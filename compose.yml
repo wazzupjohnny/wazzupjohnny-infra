@@ -38,6 +38,9 @@ services:
       GITHUB_WEB_REPOSITORY: ${GITHUB_WEB_REPOSITORY:-}
     volumes:
       - media:/data/media
+    networks:
+      default:
+        aliases: [wazzupjohnny-api]
     depends_on:
       db:
         condition: service_healthy
