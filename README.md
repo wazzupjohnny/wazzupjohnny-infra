@@ -3,7 +3,7 @@
 Прод бэкенда [wazzupjohnny.ru](https://wazzupjohnny.ru). Фронтенд живёт на GitHub Pages.
 
 ```
-api.wazzupjohnny.ru → nginx сервера (TLS) → сеть edge → gateway → api (Django) → db
+api.wazzupjohnny.ru, admin.wazzupjohnny.ru → nginx сервера (TLS) → сеть edge → gateway → api (Django) → db
                                                                └→ /media/ с диска
 ```
 
@@ -24,4 +24,4 @@ api.wazzupjohnny.ru → nginx сервера (TLS) → сеть edge → gateway
 4. В `/opt/wazzupjohnny`:
    `docker compose exec api python manage.py import_content` и
    `docker compose exec api python manage.py createsuperuser`.
-5. Имя `api.wazzupjohnny.ru` в сертификате и блок `nginx/edge.conf` в общем nginx.
+5. Имена `api` и `admin` в сертификате и блок `nginx/edge.conf` в общем nginx.
