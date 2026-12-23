@@ -10,7 +10,7 @@ api.wazzupjohnny.ru → nginx сервера (TLS) → сеть edge → gateway
 | Файл | Зачем |
 |---|---|
 | `compose.yml` | сервисы `gateway`, `api`, `db` |
-| `nginx/gateway.conf` | медиафайлы, прокси в API, лимит на вход в админку |
+| `nginx/gateway/default.conf` | медиафайлы, прокси в API, лимит на вход в админку |
 | `nginx/edge.conf` | блок для общего nginx сервера (репозиторий `amplitude-infra`) |
 | `scripts/server-setup.sh` | разовая подготовка сервера: пользователь, ключ, секреты |
 | `scripts/deploy.sh` | дамп базы, новый образ, откат, если API не поднялся |
