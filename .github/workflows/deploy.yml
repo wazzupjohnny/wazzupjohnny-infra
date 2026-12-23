@@ -22,7 +22,7 @@ jobs:
           source: compose.yml,nginx,scripts
           target: /opt/wazzupjohnny
 
-      # До первого деплоя API образа ещё нет, запускать нечего.
+      # Если образа API ещё нет, запускать нечего
       - name: Apply
         uses: appleboy/ssh-action@v1
         with:

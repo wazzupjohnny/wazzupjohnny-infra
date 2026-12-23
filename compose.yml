@@ -9,12 +9,12 @@ x-service: &service
       max-file: '3'
 
 services:
-  # Единственная точка входа. Внешний nginx сервера проксирует сюда через сеть edge.
+  # Сюда приходят запросы с внешнего nginx
   gateway:
     <<: *service
     image: nginx:1.29-alpine
     volumes:
-      # Папкой, а не файлом: деплой заменяет файл новым, и контейнер остался бы со старым.
+      # Монтируем папку, иначе после деплоя остаётся старый конфиг
       - ./nginx/gateway:/etc/nginx/conf.d:ro
       - media:/data/media:ro
     networks:

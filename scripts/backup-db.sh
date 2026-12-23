@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# Дамп базы в backups/. Хранит 14 последних.
+# Бэкап базы, храним 14 последних
 set -euo pipefail
 cd "$(dirname "$0")/.."
 
